@@ -40,7 +40,3 @@ Inventory<T extends Item>: generic array-based list of collected items
 Scoring
 
 10 points per coin, plus a time bonus of up to 500 points for escaping quickly.
-
-Sources / Inspiration
-Java Swing documentation (Oracle)
-Add any other sources or inspiration here.
