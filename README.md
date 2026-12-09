@@ -2,6 +2,8 @@ Dungeon Dash
 
 By Liz Olin
 
+## Please view this in "Code" mode and/or download it to read everything. Thank you!
+
 Dungeon Dash is a 2D maze game written in Java with Swing. Find the key, reach the exit, and don't get caught by the monster. Each coin you pick up adds to your score, but it also makes the monster faster.
 
 How to Run
